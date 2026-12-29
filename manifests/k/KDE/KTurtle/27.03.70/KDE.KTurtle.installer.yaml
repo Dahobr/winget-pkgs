@@ -1,0 +1,24 @@
+# Created with YamlCreate.ps1 Dumplings Mod
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: KDE.KTurtle
+PackageVersion: 27.03.70
+InstallerType: nullsoft
+UpgradeBehavior: install
+ProductCode: kturtle
+ReleaseDate: 2026-12-29
+Installers:
+- Architecture: x64
+  Scope: user
+  InstallerUrl: https://cdn.kde.org/ci-builds/education/kturtle/master/windows/kturtle-master-1348-windows-cl-msvc2026-x86_64.exe
+  InstallerSha256: 327DD184CC86E738260B47582A08DD4B42E5ABF762380EF3F75F1A834E7D25BA
+  InstallerSwitches:
+    Custom: /CurrentUser
+- Architecture: x64
+  Scope: machine
+  InstallerUrl: https://cdn.kde.org/ci-builds/education/kturtle/master/windows/kturtle-master-1348-windows-cl-msvc2026-x86_64.exe
+  InstallerSha256: 327DD184CC86E738260B47582A08DD4B42E5ABF762380EF3F75F1A834E7D25BA
+  InstallerSwitches:
+    Custom: /AllUsers
+ManifestType: installer
+ManifestVersion: 1.28.0
